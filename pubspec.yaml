@@ -1,5 +1,5 @@
 name: blue_message
-description: A Bluetooth Classic messaging app for Android.
+description: Bluetooth Classic messenger for Android
 publish_to: 'none'
 
 version: 1.0.0+1
@@ -11,8 +11,7 @@ dependencies:
 flutter:
 sdk: flutter
 cupertino_icons: ^1.0.8
-flutter_bluetooth_serial: ^0.4.0
-permission_handler: ^11.3.1
+bluetooth_serial_next: ^1.0.0
 shared_preferences: ^2.3.2
 
 dev_dependencies:
