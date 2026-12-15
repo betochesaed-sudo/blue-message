@@ -1,0 +1,11 @@
+- name: Dart/Flutter Package Analyzer (PANA)
+  # You may pin to the exact commit or the version.
+  # uses: flutterings/dart-package-analyzer@bff0f9679d1d54b3a926d623d0a3d5ab91ea64bf
+  uses: flutterings/dart-package-analyzer@v1
+  with:
+    # The version of Flutter to use
+    flutter_version: # optional, default is 3.13.9
+    # The channel of Flutter to use
+    flutter_channel: # optional, default is stable
+    # Path of the package relatively to the root of the repository
+    relativePath: # optional, default is 
